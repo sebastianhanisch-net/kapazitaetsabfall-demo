@@ -278,7 +278,7 @@ Nicht geprüft: der Browser (Darstellung, Mausbedienung), ein Lauf unter Linux u
 |---|---|
 | `.github/workflows/tests.yml` | CI: Push, Pull Request, wöchentlicher Canary |
 | `.gitignore` | venv, Caches, Streamlit-Secrets |
-| `.streamlit/config.toml` | Streamlit-Einstellungen (Port 11312, keine Nutzungsstatistik) |
+| `.streamlit/config.toml` | Streamlit-Einstellungen (keine Nutzungsstatistik) |
 | `app.py` | Streamlit-App: Ergebnis, drei Kernfragen, drei Experimente, Absatz Mikro, Grenzen, 📐-Expander |
 | `kfa_constants.py` | Regler-Grenzen, feste Annahmen, Farben, Presets |
 | `kfa_ctm.py` | **CTM-Kern** (Godunov, Senden/Empfangen, Zeitschritt, Lauf); Kopie aus Stück 1, geändert nur zusammen mit den Kopien |
